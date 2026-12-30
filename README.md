@@ -44,6 +44,8 @@ Features:
 
 Tech Stack : Python · openWakeWord · SpeechRecognition · Groq API · PyAutoGUI
 
+Features:
+
 🔸 Built a Windows voice assistant with offline “Hey Jarvis” wake-word detection.
 
 🔸 Implemented 30+ voice-controlled actions for apps, browsers, files, media, and messaging.
@@ -56,6 +58,8 @@ Tech Stack : Python · openWakeWord · SpeechRecognition · Groq API · PyAutoGU
 
 Tech Stack : Python · TensorFlow · Keras · Flask
 
+Features:
+
 🔸 Trained a deep learning model on the MNIST dataset to recognize handwritten digits from 0 to 9.
 
 🔸 Preprocessed images by resizing them to 28 × 28 pixels and normalizing pixel values.
@@ -67,6 +71,8 @@ Tech Stack : Python · TensorFlow · Keras · Flask
 ## Language Translator
 
 Tech Stack : Python · Flask · HTML · CSS
+
+Features:
 
 🔸 Built a multilingual web application for translating text.
 
