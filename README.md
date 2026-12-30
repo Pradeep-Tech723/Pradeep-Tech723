@@ -20,81 +20,61 @@
 
 🔸CSS
 
+🔸Django
+
 🔸Java script
 
 ## 📂 Projects
 
-## 🌐 Language Translator
+## Breast Cancer Prediction System
 
-Web app for instant multilingual text translation
-
-Tech Stack : Python,Flask,HTML,CSS,JavaScript,TranslationAPI
+Tech Stack : Python · Scikit-learn · Flask
 
 Features:
 
-🔸Translate text into multiple languages
+🔸Built a machine learning classifier to distinguish benign from malignant breast tumors.
+  
+🔸Preprocessed diagnostic data and selected features for model training.
+  
+🔸Trained and evaluated the classifier using diagnostic features.
+  
+🔸Integrated the trained model into a Flask web application.
 
-🔸User-friendly and responsive interface
+## Jarvis: Voice-Controlled Laptop Assistant
 
-🔸Fast and accurate translations
+Tech Stack : Python · openWakeWord · SpeechRecognition · Groq API · PyAutoGUI
 
-🔸Copy translated text
+🔸 Built a Windows voice assistant with offline “Hey Jarvis” wake-word detection.
 
-🔸Error handling for invalid input
+🔸 Implemented 30+ voice-controlled actions for apps, browsers, files, media, and messaging.
 
-## 📦 Inventory Management System
+🔸 Integrated the Groq API with tool calling to handle multi-step requests.
 
-Web app for managing inventory and stock
+🔸 Added local command matching to respond quickly to simple requests.
 
-Tech Stack : PHP,MySQL,HTML,CSS,JavaScript,XAMPP
+## Handwritten Digit Recognition
 
-Features:
+Tech Stack : Python · TensorFlow · Keras · Flask
 
-🔸Add, edit & delete products
+🔸 Trained a deep learning model on the MNIST dataset to recognize handwritten digits from 0 to 9.
 
-🔸Stock Management
+🔸 Preprocessed images by resizing them to 28 × 28 pixels and normalizing pixel values.
 
-🔸Product search functionality
+🔸 Built a Flask web app that sends images to the trained model for prediction.
 
-🔸User-friendly dashboard
+🔸 Displayed the predicted digit and its confidence score in the web interface.
 
-🔸Database integration with MySQL
+## Language Translator
 
-## 🔢 Handwritten Digit Recognition
+Tech Stack : Python · Flask · HTML · CSS
 
-AI-Powered handwritten digit recognition system
+🔸 Built a multilingual web application for translating text.
 
-Tech Stack : Python,Tensor flow,Keras,Flask,HTML,CSS,JavaScript,OpenCV
+🔸 Created an interactive interface for entering text and selecting source and target languages.
 
-Features:
+🔸 Connected the Flask backend to a translation service API.
 
-🔸Handwritten digit recognition
-
-🔸Canvas Based digit input
-
-🔸Real time prediction
-
-🔸Trained using the MNSIT dataset
-
-🔸High prediction accuracy
-
-🔸Responsive web interface
-
-## 🏨 Hotel Booking System
-
-Web application for hotel room booking & management
-
-Tech Stack : HTML,CSS,JavaScript
-
-Features:
-
-🔸Browse available rooms
-
-🔸Customer information management
-
-🔸Reservation management
-
-🔸Responsive design
+🔸 Displayed the translated text in the web interface.
 
 ## 🌱 Currently Learning
 
